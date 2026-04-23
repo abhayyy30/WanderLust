@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body{
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("./assets/wanderlustbg.webp");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+@custom-variant dark (&:where(.dark, .dark *));
